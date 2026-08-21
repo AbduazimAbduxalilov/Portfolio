@@ -1,0 +1,280 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #1f242d;
+    color: white;
+    font-family: Arial;
+}
+
+header {
+    padding: 20px 80px;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.container h2 {
+    font-size: 28px;
+}
+
+ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+ul a {
+    color: white;
+    text-decoration: none;
+}
+
+
+
+
+.bosh {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 100px;
+}
+
+.matn {
+    width: 500px;
+}
+
+.matn h1 {
+    font-size: 50px;
+    margin: 15px 0;
+}
+
+.matn h3 {
+    font-size: 25px;
+}
+
+.matn p {
+    font-size: 18px;
+    margin: 25px 0;
+}
+
+button {
+    padding: 12px 25px;
+
+    border: none;
+    border-radius: 20px;
+
+    background-color: #00eeff;
+
+    box-shadow: 0 0 15px #00eeff;
+}
+
+.logolar {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.logolar img {
+    width: 25px;
+    height: 25px;
+}
+section h2 span{
+    color: #00EEFF;
+}
+    
+    
+    
+
+    
+
+
+
+
+
+.haqimda {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 70px;
+
+    padding: 100px;
+
+    background-color: #323946;
+}
+
+.haqimda-rasm img {
+    width: 280px;
+    height: 280px;
+
+    border-radius: 50%;
+
+    box-shadow: 0 0 25px #00eeff;
+}
+
+.haqimda-matn {
+    width: 500px;
+}
+
+.haqimda-matn h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.haqimda-matn h3 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.haqimda-matn p {
+    margin-bottom: 25px;
+}
+
+
+
+
+.xizmat {
+    padding: 100px;
+    text-align: center;
+}
+
+.xizmat h2 {
+    font-size: 40px;
+    margin-bottom: 50px;
+}
+
+.qutilar {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.quti {
+    width: 30%;
+
+    padding: 30px;
+
+    background-color: #323946;
+
+    border-radius: 15px;
+
+    box-shadow: 0 0 15px #00eeff;
+}
+
+.quti h3 {
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.quti p {
+    margin-bottom: 25px;
+}
+
+
+
+
+.portfolio {
+    padding: 100px;
+
+    background-color: #323946;
+     
+    text-align: center;
+}
+
+.portfolio h2 {
+    font-size: 40px;
+    margin-bottom: 50px;
+}
+
+.loyihalar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 25px;
+   
+}
+
+.loyiha {
+     width: 376px;
+    height: 251px;
+    
+    border-radius: 20px;
+}
+
+.loyiha img {
+    width: 100%;
+    gap: 25px;    
+}
+
+.big{
+     width: 750px;
+    height: 280px;
+}
+
+
+
+.aloqa {
+    padding: 100px;
+    text-align: center;
+}
+.aloqa h2 {
+    font-size: 40px;
+    margin-bottom: 40px;
+}
+.formalar {
+    width: 700px;
+    margin: auto;
+}
+.formalar input {
+    width: 48%;
+    padding: 15px;
+    margin: 5px;
+    background-color: #323946;
+    color: white;
+    border: none;
+}
+
+.formalar textarea {
+    width: 98%;
+    height: 150px;
+    margin: 10px;
+    padding: 15px;
+    background-color: #323946;
+    color: white;
+    border-radius: 10px;
+}
+
+.formalar button {
+    margin-top: 15px;
+
+}
+footer {
+   
+    height: 80px;
+    padding: 21px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #323946;
+
+
+}
+footer p{
+ 
+ display: flex;  
+ justify-content: start;
+ 
+
+ 
+ 
+}
+.up_parent{
+    display: flex;
+}
